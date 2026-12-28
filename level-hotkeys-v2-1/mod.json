@@ -1,0 +1,21 @@
+{
+    "geode": "6.2.0",
+    "gd": {
+        "win": "2.2091"
+    },
+    "id": "custom.level-hotkeys",
+    "name": "Level Hotkeys v2",
+    "version": "v2.1.0",
+    "developer": "3rxs",
+    "description": "Open and start your favorite levels with a hotkey.",
+    "settings": {
+        "manage": {
+            "type": "button",
+            "name": "Level Hotkeys",
+            "description": "Set your key combinations and level IDs.",
+            "buttons": {
+                "open": "Edit"
+            }
+        }
+    }
+}
